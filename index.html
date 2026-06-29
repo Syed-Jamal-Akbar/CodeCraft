@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeCraft | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar">
+            <div class="brand">
+                <div class="brand-mark">C</div>
+                <div class="brand-copy">
+                    <h1>CodeCraft</h1>
+                    <p>Developer Portfolio</p>
+                </div>
+            </div>
+
+            <button class="toggle-btn" id="toggleSidebar" aria-label="Toggle sidebar">☰</button>
+
+            <nav class="nav-links" aria-label="Primary navigation">
+                <button class="nav-item active" data-target="home" aria-pressed="true">
+                    <span class="nav-icon">⌂</span>
+                    <span class="nav-label">Home</span>
+                </button>
+                <button class="nav-item" data-target="skills" aria-pressed="false">
+                    <span class="nav-icon">⚙</span>
+                    <span class="nav-label">Skills Registry</span>
+                </button>
+                <button class="nav-item" data-target="progress" aria-pressed="false">
+                    <span class="nav-icon">▣</span>
+                    <span class="nav-label">Progress Bar</span>
+                </button>
+                <button class="nav-item" data-target="timeline" aria-pressed="false">
+                    <span class="nav-icon">⏳</span>
+                    <span class="nav-label">Timeline</span>
+                </button>
+                <button class="nav-item" data-target="sandbox" aria-pressed="false">
+                    <span class="nav-icon">⌘</span>
+                    <span class="nav-label">Coding Input</span>
+                </button>
+                <button class="nav-item" data-target="courses" aria-pressed="false">
+                    <span class="nav-icon">📘</span>
+                    <span class="nav-label">Courses</span>
+                </button>
+                <button class="nav-item" data-target="contact" aria-pressed="false">
+                    <span class="nav-icon">✉</span>
+                    <span class="nav-label">Contact</span>
+                </button>
+            </nav>
+        </aside>
+
+        <main class="content-panel">
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">Full-stack developer · Cloud-first engineer</p>
+                    <h2 id="page-title">Home</h2>
+                </div>
+                <div class="topbar-actions">
+                    <div class="status-pill">Available for projects</div>
+                </div>
+            </header>
+
+            <section id="content-area" class="content-area" aria-live="polite">
+                <section class="content-section active" id="home">
+                    <div class="hero-card">
+                        <div class="hero-copy">
+                            <p class="section-tag">Developer Portfolio</p>
+                            <h3>Building fast, elegant experiences from idea to deployment.</h3>
+                            <p>
+                                I design resilient web platforms, ship polished interfaces, and turn complex systems into
+                                clear, maintainable products.
+                            </p>
+                            <div class="hero-actions">
+                                <a href="#contact" class="btn btn-primary">Let's connect</a>
+                                <a href="#skills" class="btn btn-secondary">Explore stack</a>
+                            </div>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat-card">
+                                <strong>8+</strong>
+                                <span>Years crafting software</span>
+                            </div>
+                            <div class="stat-card">
+                                <strong>50+</strong>
+                                <span>Launch-ready features shipped</span>
+                            </div>
+                            <div class="stat-card">
+                                <strong>24/7</strong>
+                                <span>Focus on clean architecture</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-section" id="skills">
+                    <div class="section-header">
+                        <p class="section-tag">Skills Registry</p>
+                        <h3>Track progress for each core skill</h3>
+                    </div>
+                    <div id="skill-grid" class="card-grid"></div>
+                </section>
+
+                <section class="content-section" id="progress">
+                    <div class="section-header">
+                        <p class="section-tag">Progress Tracking</p>
+                        <h3>Monitor your mastery level live</h3>
+                    </div>
+                    <div id="progress-cards" class="progress-cards">
+                        <p class="empty-state">Tap a skill level button to add progress here.</p>
+                    </div>
+                </section>
+
+                <section class="content-section" id="timeline">
+                    <div class="section-header">
+                        <p class="section-tag">Timeline</p>
+                        <h3>Milestones from learning to leadership</h3>
+                    </div>
+                    <div class="timeline-list">
+                        <div class="timeline-item">
+                            <span class="timeline-year">2018</span>
+                            <div>
+                                <h4>Started building web projects</h4>
+                                <p>Learned HTML, CSS, and JavaScript while creating practical tools.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-year">2021</span>
+                            <div>
+                                <h4>Moved into full-stack delivery</h4>
+                                <p>Scaled from front-end experimentation to shipping complete applications.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-year">2025</span>
+                            <div>
+                                <h4>Leading modern product teams</h4>
+                                <p>Focus now includes system design, performance, and team enablement.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-section" id="sandbox">
+                    <div class="section-header">
+                        <p class="section-tag">Coding Input</p>
+                        <h3>Interactive sandbox for quick experiments</h3>
+                    </div>
+                    <div class="sandbox-card">
+                        <textarea id="sandbox-input" spellcheck="false">console.log('Hello from the sandbox');\nconst message = 'Build faster';\nconsole.log(message);</textarea>
+                        <div class="sandbox-controls">
+                            <span class="sandbox-language">Language: JavaScript</span>
+                            <button class="btn btn-primary" id="runSandbox">Run snippet</button>
+                        </div>
+                        <pre id="sandbox-output">Output will appear here.</pre>
+                    </div>
+                </section>
+
+                <section class="content-section" id="courses">
+                    <div class="section-header">
+                        <p class="section-tag">Courses</p>
+                        <h3>Learning paths that keep the craft sharp</h3>
+                    </div>
+                    <div class="card-grid">
+                        <article class="info-card">
+                            <h4>Advanced React</h4>
+                            <p>State architecture, hooks, performance tips, and production patterns.</p>
+                        </article>
+                        <article class="info-card">
+                            <h4>System Design Essentials</h4>
+                            <p>Scalable APIs, caching layers, and distributed data fundamentals.</p>
+                        </article>
+                        <article class="info-card">
+                            <h4>Design for Developers</h4>
+                            <p>Clean UI systems, accessibility, and modern visual storytelling.</p>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="content-section" id="contact">
+                    <div class="section-header">
+                        <p class="section-tag">Contact</p>
+                        <h3>Let's build something meaningful together</h3>
+                    </div>
+                    <div class="contact-card">
+                        <p>Email: hello@codecraft.dev</p>
+                        <p>Location: Remote · Worldwide</p>
+                        <a class="btn btn-primary" href="mailto:hello@codecraft.dev">Send a message</a>
+                    </div>
+                </section>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
